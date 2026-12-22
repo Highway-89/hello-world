@@ -12,8 +12,8 @@ while True:
     except ValueError:
         print("Please type only number")
         continue
-#
-
+#try except is a guardrail to prevent crash
+    
     if not (1<= user_input <= 10):
         print("Please guess a number only from 1 - 10")
         continue
